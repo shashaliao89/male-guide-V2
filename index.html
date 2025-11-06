@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#b8a890" />
+    <meta name="description" content="世界男性圖鑑｜2025 冬季下船指南：輸入描述，即時比對 15 種男性類型，提供娛樂性參考與自救解方。" />
+    <title>世界男性圖鑑｜2025 冬季下船指南</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-layers" aria-hidden="true"></div>
+    <header class="container hero" role="banner">
+      <h1 class="hero__title">世界男性圖鑑</h1>
+      <p class="hero__subtitle">2025 冬季下船指南｜女性同胞自救解方</p>
+
+      <section class="chat" aria-label="輸入描述以分析類型">
+        <div class="input-group">
+          <label class="visually-hidden" for="userInput">描述你遇到的他</label>
+          <input
+            id="userInput"
+            class="input"
+            type="text"
+            inputmode="text"
+            autocomplete="off"
+            placeholder="描述你遇到的他，例如：總是說要帶我去玩但從不實現..."
+            aria-describedby="examples-help"
+          />
+          <button id="sendBtn" class="btn btn--primary" type="button" aria-label="立即分析">分析</button>
+        </div>
+        <div id="examples-help" class="example-tags" aria-live="polite">
+          <button class="chip" data-example="總是承諾很多但從不實現">承諾控</button>
+          <button class="chip" data-example="對很多女生都很好很曖昧">博愛型</button>
+          <button class="chip" data-example="什麼都要問媽媽意見">媽寶</button>
+          <button class="chip" data-example="很會追但追到就變冷淡">甘蔗男</button>
+          <button class="chip" data-example="同時跟很多人聊天">養魚</button>
+        </div>
+      </section>
+    </header>
+
+    <main class="container" role="main">
+      <section id="resultSection" class="section section--hidden" aria-label="分析結果" aria-live="polite">
+        <div class="panel">
+          <h2 class="section__title">🎯 分析結果</h2>
+          <div id="resultCards" class="cards cards--results"></div>
+        </div>
+      </section>
+
+      <div class="divider" role="separator">
+        <div class="divider__text">📖 完整圖鑑一覽 - 15 種男性類型</div>
+      </div>
+
+      <section aria-label="完整卡片清單">
+        <div id="card-grid" class="cards"></div>
+      </section>
+    </main>
+
+    <footer class="container footer" role="contentinfo">
+      <p>此圖鑑僅供娛樂參考，請以輕鬆幽默的心情服用</p>
+      <button id="themeToggle" class="btn btn--ghost" type="button" aria-pressed="false" aria-label="切換主題">切換主題</button>
+    </footer>
+
+    <dialog id="detailDialog" class="modal" aria-label="詳情">
+      <form method="dialog" class="modal__content">
+        <button class="modal__close" value="close" aria-label="關閉">×</button>
+        <div id="modal-body"></div>
+      </form>
+    </dialog>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
